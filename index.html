@@ -1,0 +1,6 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Inventario sencillo</title><link rel="stylesheet" href="style.css"></head>
+<body><main><h1>Control de inventario</h1><p>Un ejemplo para registrar productos en este navegador.</p>
+<form id="form"><input id="nombre" placeholder="Nombre del producto" maxlength="60" required><input id="cantidad" type="number" placeholder="Cantidad" min="0" max="1000000" required><button>Guardar producto</button><button type="button" id="cancelar" hidden>Cancelar edición</button></form>
+<label for="buscar">Buscar producto</label><input id="buscar" placeholder="Escribí un nombre"><p id="mensaje" role="status"></p>
+<div class="tabla"><table><thead><tr><th>Producto</th><th>Cantidad</th><th>Acciones</th></tr></thead><tbody id="lista"></tbody></table></div><p class="nota">Los datos se guardan solo en este navegador. No es una base de datos compartida.</p></main><script src="app.js"></script></body></html>
